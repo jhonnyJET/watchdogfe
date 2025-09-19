@@ -1,4 +1,4 @@
-FROM nginx:stable
+FROM docker.io/nginx:stable
 
 
 WORKDIR /etc/nginx
