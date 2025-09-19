@@ -80,7 +80,7 @@
 .grid-table {
   display: grid;
   grid-template-columns: 150px repeat(auto-fit, minmax(180px, 1fr)); /* Ajuste automático para evitar sobreposição */
-  grid-auto-rows: 120px;
+  grid-auto-rows: 160px;
   border-collapse: collapse;
   z-index: 2;
   position: relative;
@@ -135,7 +135,6 @@
 .carousel-track {
   flex-grow: 1;
   display: flex;
-  justify-content: center;
   align-items: center;
 }
 
@@ -145,7 +144,6 @@
   padding: 2px 4px;
   border-radius: 4px;
   font-size: 12px;
-  text-align: center;
   min-width: 80px;
 }
 
